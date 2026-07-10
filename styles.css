@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  padding: 0;
+  /*box-sizing: border-box;  Keeps element sizes predictable */
+}
+@import url('https://googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+:root {
+    --bg-color1: green;
+    --bg-color2: yellow;
+    --bg-color3: red;
+    --text-color1: white;
+    --text-color2: black;
+    --text-color3: white;
+    --font1: 'Poppins', sans-serif;
+    --font2:  "Inter", sans-serif;
+    --font3: "Roboto", sans-serif;
+}
+
+header {
+    background-color: var(--bg-color1);
+    color: var(--text-color1);
+    height: 10vh;
+    padding: 10px;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+  /* width: 100vw;*/
+    padding-bottom: 0;
+    font-family: var(--font1);
+}
+
+nav {
+    font-size: 1.2em;
+    display: flex;
+    justify-content: space-between;
+    align-items: right;
+    gap: 1em;
+   
+}
+
+.about {
+    background-color: var(--bg-color2);
+    height: 30vh;
+    padding-top: 0;
+    padding: 0.5em;
+    color: var(--text-color2);
+    font-family: var(--font2);
+}
+
+.skills {
+    background-color: var(--bg-color3);
+    color: var(--text-color3);
+    font-family: var(--font3);
+}
+footer {
+    background-color: blue;
+    color: var(--text-color1);
+    height: 10vh;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1em;
+
+}
